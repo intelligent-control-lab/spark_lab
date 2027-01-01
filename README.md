@@ -4,6 +4,8 @@
   <a href="CHANGELOG.md"><img alt="SPARK Lab 1.0.0" src="https://img.shields.io/badge/SPARK%20Lab-1.0.0-087E72"></a>
   <a href="#standalone-installation"><img alt="Python 3.10 or newer" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&amp;logoColor=white"></a>
   <a href="#using-spark-simulation"><img alt="SPARK 3.0.0 for G1 simulation" src="https://img.shields.io/badge/SPARK-3.0.0-3159AA"></a>
+  <a href="docs/tutorials/g1_mimic.md#install-mjlab-separately"><img alt="Optional mjlab 1.4.0" src="https://img.shields.io/badge/mjlab-1.4.0-087E72"></a>
+  <a href="spark_lab/locomotion/unitree_g1/TRAINING.md#environment-and-preflight"><img alt="Optional Isaac Sim 6.0.0.1" src="https://img.shields.io/badge/Isaac%20Sim-6.0.0.1-548600?logo=nvidia&amp;logoColor=white"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-496879"></a>
 </p>
 
