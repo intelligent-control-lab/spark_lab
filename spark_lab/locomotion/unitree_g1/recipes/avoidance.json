@@ -1,0 +1,17 @@
+{
+  "family": "avoid",
+  "ball_max_angular_velocity_deg_s": 5729.5779513082325,
+  "actuator_mode": "implicit",
+  "allow_self_collision": true,
+  "randomize_initial_episode_length": true,
+  "reset_joint_velocity": [0.0, 0.0],
+  "domain_randomization": true,
+  "push_interval": 5.0,
+  "push_velocity": [-0.5, 0.5],
+  "command_x": [-0.5, 1.0],
+  "command_y": [0.0, 0.0],
+  "command_yaw": [0.0, 0.0],
+  "command_curriculum": false,
+  "ball_warmup_steps": 0,
+  "reward_weights": {}
+}

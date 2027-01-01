@@ -1,0 +1,35 @@
+{
+  "schema": "spark.locomotion_checkpoints.v1",
+  "models": {
+    "walking": {
+      "source_run": "spark_g1_walk_20261005",
+      "checkpoint_usage": "initialize-from",
+      "training_method": "SPARK Isaac PPO teachers from random initialization; standing/walking distillation",
+      "files": {
+        "checkpoint.pt": {
+          "sha256": "6c6857b73fa425d62c96d05ddfc82cd64f84c9dddcb21594405a27a1dd0957a9",
+          "bytes": 3475253
+        },
+        "result.json": {
+          "sha256": "ee3f52ab9a306e3273342d83f80eacbed3ef0d234ce7f7d4cf82b12eb91788aa",
+          "bytes": 2047
+        }
+      }
+    },
+    "avoidance": {
+      "source_run": "spark_g1_avoid_20261005",
+      "checkpoint_usage": "resume-or-initialize-from",
+      "training_method": "SPARK Isaac PPO teachers from random initialization; standing/walking distillation; avoidance PPO refinement",
+      "files": {
+        "checkpoint.pt": {
+          "sha256": "3c64a5d526e21726a6043e42ec4e87ac0277e3803899e9255c01482adbaba5bd",
+          "bytes": 10416693
+        },
+        "result.json": {
+          "sha256": "c9b6ea717475e96872a2177fdcc4dd0044129192851f0f8a23bb9c40c58da103",
+          "bytes": 12066
+        }
+      }
+    }
+  }
+}

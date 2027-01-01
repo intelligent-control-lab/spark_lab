@@ -1,0 +1,28 @@
+{
+  "family": "avoid",
+  "actuator_mode": "implicit",
+  "randomize_initial_episode_length": true,
+  "reset_joint_velocity": [
+    0.0,
+    0.0
+  ],
+  "domain_randomization": false,
+  "push_interval": 0.0,
+  "command_x": [
+    -0.5,
+    1.0
+  ],
+  "command_y": [
+    0.0,
+    0.0
+  ],
+  "command_yaw": [
+    0.0,
+    0.0
+  ],
+  "command_curriculum": false,
+  "ball_warmup_steps": 1000000000,
+  "reward_weights": {
+    "termination": 0.0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "throws": [
+    {
+      "name": "cross",
+      "start": 0.38,
+      "duration": 1.7,
+      "radius": 0.065,
+      "trajectory": {
+        "kind": "linear",
+        "position": [
+          0,
+          2.7,
+          1.324
+        ],
+        "velocity": [
+          0,
+          -3,
+          0
+        ]
+      }
+    }
+  ]
+}

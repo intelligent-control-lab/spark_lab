@@ -1,0 +1,16 @@
+{
+  "family": "push",
+  "actuator_mode": "implicit",
+  "randomize_initial_episode_length": true,
+  "reset_joint_velocity": [0.0, 0.0],
+  "domain_randomization": true,
+  "push_interval": 5.0,
+  "command_x": [-0.5, 1.0],
+  "command_y": [-0.3, 0.3],
+  "command_yaw": [-0.1, 0.1],
+  "command_initial_extent": 0.1,
+  "command_success_threshold": 0.8,
+  "command_curriculum_sampling": "boundary",
+  "ball_warmup_steps": 1000000000,
+  "reward_weights": {}
+}

@@ -1,0 +1,13 @@
+{
+  "family": "avoid",
+  "actuator_mode": "implicit",
+  "randomize_initial_episode_length": true,
+  "command_x": [-0.5, 1.0],
+  "command_y": [-0.3, 0.3],
+  "command_yaw": [-0.1, 0.1],
+  "command_initial_extent": 0.1,
+  "command_curriculum_sampling": "boundary",
+  "command_success_threshold": 0.8,
+  "ball_warmup_steps": 1000000000,
+  "reward_weights": {"termination": 0.0}
+}

@@ -1,0 +1,47 @@
+{
+  "policy_sha256": "f27744c41475a7fa746b117d234ee47d36dbc1ca5abd8ef39baddc60475feb04",
+  "config_sha256": "cf18b35c58ea24d8831ec7ca218db78e194b89f2d52402e60916c756b662f670",
+  "onnx_max_abs_error": 9.5367431640625e-07,
+  "input_dimension": 512,
+  "action_dimension": 29,
+  "checkpoint_sha256": "6c6857b73fa425d62c96d05ddfc82cd64f84c9dddcb21594405a27a1dd0957a9",
+  "completed_iterations": 0,
+  "supervised_updates": 6000,
+  "training_method": "supervised_distillation",
+  "initialization": {
+    "method": "supervised_distillation",
+    "seed": 83051,
+    "supervised_updates": 6000,
+    "batch_size": 512,
+    "learning_rate": 0.0001,
+    "walking_checkpoint_sha256": "a969df0e167ce1c9bae21e5934a9591834f7a447ca8b4a007c67548156124b41",
+    "standing_checkpoint_sha256": "00d5cb436f45529594bb2b6e1d637732810672d78c371c4634524b0c940c44c5",
+    "walking_parent_completed_iterations": 1001,
+    "standing_parent_completed_iterations": 1801,
+    "parent_initialization": null,
+    "standing_parent_initialization": null,
+    "optimizer": "fresh PPO state; supervised Adam state not resumed",
+    "data": [
+      {
+        "path": "mujoco_stand.hdf5",
+        "sha256": "be7c27a1735fba68816778467ae2fcfbcf34cdd682d22da0eba0ffe42acb430f",
+        "policy_sha256": "cada8fee303d717e0273f1503c4d5a005039b37dee07327b939dab999aee0b23"
+      },
+      {
+        "path": "mujoco_forward.hdf5",
+        "sha256": "4b4fb1fb5fdb39fa697ce1bb461f50bd613cab6556b5cc6584ed54920e3a4ff5",
+        "policy_sha256": "cada8fee303d717e0273f1503c4d5a005039b37dee07327b939dab999aee0b23"
+      },
+      {
+        "path": "mujoco_backward.hdf5",
+        "sha256": "3f4c4a8a80a6df54c907207eb639ec8c4d2c39ffc87c3a795c645e55a87d3ef7",
+        "policy_sha256": "cada8fee303d717e0273f1503c4d5a005039b37dee07327b939dab999aee0b23"
+      },
+      {
+        "path": "mujoco_stand.hdf5",
+        "sha256": "e77e42efae0306eed55a482ab7918b2f08945cf37470b390055e38bfe8ab41fb",
+        "policy_sha256": "fce284db8574b6d53ff906d03009635195054a2d8064d691b810f40061465470"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spark_lab"
+version = "1.0.0"
+description = "Training and export tools for SPARK policies."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+
+[project.urls]
+Homepage = "https://intelligent-control-lab.github.io/spark/"
+Repository = "https://github.com/intelligent-control-lab/spark_lab"
+Tutorials = "https://github.com/intelligent-control-lab/spark_lab/tree/main/docs/tutorials"
+Issues = "https://github.com/intelligent-control-lab/spark_lab/issues"
+
+[project.optional-dependencies]
+g1 = ["spark_pipeline[trajectory]==3.0.0"]
+test = ["numpy", "pytest>=8", "ruff==0.16.3"]
+ppo = ["torch", "rsl-rl-lib==3.0.1", "tensordict>=0.7", "tensorboard"]
+distillation = ["torch"]
+export = ["torch", "numpy", "onnx", "onnxruntime"]
+safety = ["numpy", "torch>=2.0"]
+
+[tool.setuptools]
+include-package-data = false
+packages = [
+    "spark_lab",
+    "spark_lab.locomotion",
+    "spark_lab.locomotion.unitree_g1",
+    "spark_lab.locomotion.unitree_g1.training",
+    "spark_lab.locomotion.unitree_g1.pretrained",
+]
+
+[tool.setuptools.package-data]
+"spark_lab.locomotion.unitree_g1" = ["recipes/*.json", "*.md"]
+"spark_lab.locomotion.unitree_g1.pretrained" = [
+    "manifest.json", "README.md", "*/checkpoint.pt", "*/result.json",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+required-version = "==0.16.3"
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F82"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+docstring-code-format = false
